@@ -226,7 +226,7 @@ group:
 	| L_BRACE expr R_BRACE
 	| L_BRACE_LITERAL expr R_BRACE_LITERAL;
 
-abs_group: BAR expr BAR;
+abs_group: BAR expr BAR | L_BAR expr R_BAR;
 
 number: DIGIT+ (',' DIGIT DIGIT DIGIT)* ('.' DIGIT+)?;
 
